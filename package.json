@@ -1,0 +1,12 @@
+{
+  "name": "magpie-unorouter-auth",
+  "version": "0.1.0",
+  "description": "UnoRouter provider plugin for Magpie: 236 free models via an UnoRouter API key",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": { ".": "./index.mjs" },
+  "files": ["index.mjs", "README.md"],
+  "keywords": ["opencode", "opencode-plugin", "magpie", "unorouter", "provider", "router"],
+  "license": "MIT",
+  "magpie": { "maxConcurrency": 4, "icon": "https://unorouter.com/favicon.ico" }
+}
